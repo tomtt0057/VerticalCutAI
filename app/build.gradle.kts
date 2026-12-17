@@ -1,6 +1,6 @@
 plugins {
-    id("com.android.application") version "8.13.0"
-    id("org.jetbrains.kotlin.android") version "2.2.10"
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
 }
 android {
     namespace = "com.verticalcut.app"
